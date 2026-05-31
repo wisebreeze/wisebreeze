@@ -1,7 +1,7 @@
 # WiseBreeze
 
 [![GitHub User's stars](https://img.shields.io/github/stars/wisebreeze?style=flat&logo=GitHub)](https://github.com/wisebreeze)
-[![Bilibili](https://img.shields.io/badge/bilibili-智韵清风-%2300ceeb?logo=bilibili)](bilibili)
+[![Bilibili](https://img.shields.io/badge/bilibili-智韵清风-%2300ceeb?logo=bilibili)](https://space.bilibili.com/494279926)
 [![Support](https://img.shields.io/badge/support-Sponsor-ff69b4?logo=ko-fi)](https://www.ifdian.net/a/zybreeze)
 [![Profile views](https://komarev.com/ghpvc/?username=wisebreeze&label=Profile%20views&style=flat&color=orange&abbreviated=true)](https://www.github.com/wisebreeze)
 
